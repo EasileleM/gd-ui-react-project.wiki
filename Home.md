@@ -7,6 +7,6 @@ Backend endpoints:
 3. POST /api/newsletter – sign up for newsletter
 
 Main layout style:
-  max-width: 1270px;
-  padding: 0 50px;
-  box-sixing: border-box;
+*  max-width: 1270px;
+*  padding: 0 50px;
+*  box-sixing: border-box;
