@@ -1,13 +1,18 @@
 Welcome to the gd-ui-react-project wiki!
 
-Backend endpoints:
+**Backend endpoints:**
+1. GET /api/items – all items
+2. GET /api/item?page= – items with pagination (1 page – 4 items)
+3. GET /api/Items/:id – item by id
+4. POST /api/newsletter – sign up for newsletter
+5. GET /api/slider/:id - get slider image + item 
 
-1. GET /api/items – all items with pagination
-2. GET /api/Items/:id – item by id
-3. POST /api/newsletter – sign up for newsletter
-4. GET /api/slider/:id - get slider image + item 
+**Main layout style:**
+*  `max-width: 1270px;`
+*  `padding: 0 50px;`
+*  `box-sixing: border-box;`
 
-Main layout style:
-*  max-width: 1270px;
-*  padding: 0 50px;
-*  box-sixing: border-box;
+**MongoDB connection:**
+1. Install via Homebrew – `brew install mongodb/brew/mongodb-community-shell`
+2. Add <your Mongo Shell's download directory>/bin to your $PATH variable
+3. mongo "mongodb+srv://react-vptyr.mongodb.net/shop" --username admin
