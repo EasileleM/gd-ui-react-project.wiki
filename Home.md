@@ -1,16 +1,22 @@
 Welcome to the gd-ui-react-project wiki!
 
+**Responsive layout**
+* Layout is created via graceful degradation strategy
+  Breakpoints: 
+* 768px for vertical iPad
+* 320px for vertical iPhone SE
+
+**Main layout style:**
+*  `max-width: 1270px;`
+*  `padding: 0 50px;`
+*  `box-sixing: border-box;`
+
 **Backend endpoints:**
 1. GET /api/items – all items
 2. GET /api/item?page= – items with pagination (1 page – 4 items)
 3. GET /api/Items/:id – item by id
 4. POST /api/newsletter – sign up for newsletter
 5. GET /api/slider/:id - get slider image + item 
-
-**Main layout style:**
-*  `max-width: 1270px;`
-*  `padding: 0 50px;`
-*  `box-sixing: border-box;`
 
 **MongoDB connection:**
 1. Install via Homebrew – `brew install mongodb/brew/mongodb-community-shell`
