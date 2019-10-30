@@ -16,3 +16,18 @@ Welcome to the gd-ui-react-project wiki!
 1. Install via Homebrew – `brew install mongodb/brew/mongodb-community-shell`
 2. Add <your Mongo Shell's download directory>/bin to your $PATH variable
 3. mongo "mongodb+srv://react-vptyr.mongodb.net/shop" --username admin
+
+**Item entity structure:**
+- name
+- bundleInfo
+- description
+- price
+- sizes
+- colors
+- images
+- sale
+- rating
+- categories
+- brand
+- creationDate
+- amount (optional)
