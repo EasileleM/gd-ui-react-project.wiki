@@ -30,4 +30,3 @@ Welcome to the gd-ui-react-project wiki!
 - categories
 - brand
 - creationDate
-- amount (optional)
