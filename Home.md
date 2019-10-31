@@ -9,7 +9,7 @@ Welcome to the gd-ui-react-project wiki!
 **Main layout style:**
 *  `max-width: 1270px;`
 *  `padding: 0 50px;`
-*  `box-sixing: border-box;`
+*  `box-sizing: border-box;`
 
 **Backend endpoints:**
 1. GET /api/items – all items
