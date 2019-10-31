@@ -9,6 +9,7 @@ Welcome to the gd-ui-react-project wiki!
 **Main layout style:**
 *  `max-width: 1270px;`
 *  `padding: 0 50px;`
+*  `padding: 0 30px;` for iPhone 5/SE
 *  `box-sizing: border-box;`
 
 **Backend endpoints:**
