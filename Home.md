@@ -14,7 +14,7 @@ Welcome to the gd-ui-react-project wiki!
 
 **Backend endpoints:**
 1. GET /api/items – all items
-2. GET /api/item/pagination?page=&size= – items with pagination (1 page – array of items with given size(4 by default))
+2. GET /api/items/pagination?page=&size= – items with pagination (1 page – array of items with given size(4 by default))
 3. GET /api/Items/:id – item by id
 4. POST /api/newsletter – sign up for newsletter
 5. GET /api/slider/:id - get slider image + item 
