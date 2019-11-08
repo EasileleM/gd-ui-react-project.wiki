@@ -1,6 +1,6 @@
 Welcome to the gd-ui-react-project wiki!
 
-**Responsive layout**
+**Adaptive layout**
 * Layout is created via graceful degradation strategy
   Breakpoints: 
 * 768px for vertical iPad
