@@ -12,16 +12,25 @@ Welcome to the gd-ui-react-project wiki!
 *  `padding: 0 30px;` for iPhone 5/SE
 *  `box-sizing: border-box;`
 
+**Backend paginaton**
+In such endpoints, which support pagination, you can add query field "size"(4 by default) and "page"(1 by default).
+
+**Backend filters**
+In such endpoints, which support filters, you can add query field "filter=true" and then add special filters with wanted values: 
+"brands=value1,value2...", "categories=value3,value4..", "brands=value5,value6..", "colors=value7,value8..", "sizes=value9,value10..", "minprice", "minprice"
+
 **Backend endpoints:**
-1. `GET /api/items` – all items
-2. `GET /api/items/:id` – item by id
-3. `GET /api/items?id=` – array of items with given id's (e.g. id=1,2,3 will return items with id's 1, 2, 3)
-4. `GET /api/items/recent` – array of recently added items (?size= is supported(3 by default))
-5. `GET /api/items/sales` – array of items with highest sales (?size= is supported(3 by default))
-6. `GET /api/items/related/:id` - array of items, related with item with provided id (WORK IN PROGRESS)
-7. `GET /api/items/pagination?page=&size=` – items with pagination (one page – array of items with given size(4 by default)). If page number is omitted in query first page will be returned.
+1. `GET /api/items/:id` – item by id
+2. `GET /api/items?id=` – array of items with given id's (e.g. id=1,2,3 will return items with id's 1, 2, 3) and
+  array of invalid or not-found id's.
+3. `GET /api/items/recent` – array of recently added items (pagination is supported)
+4. `GET /api/items/sales` – array of items with highest sales (pagination is supported)
+5. `GET /api/items/related/:id` - array of items, related with item with provided id (pagination is supported)
+6. `GET /api/items/all - array of items (pagination and filters are supported)
+7. `GET /api/filter` - allowed filters
 8. `POST /api/newsletter` – sign up for newsletter
-9. `GET /api/slider/:id` - get slider image + item
+9. `GET /api/slider/:id` - slider image + item by id
+10. `GET /api/slider` - return all slides (support "amount" query field)
 
 **MongoDB connection:**
 1. Install via Homebrew – `brew install mongodb/brew/mongodb-community-shell`
