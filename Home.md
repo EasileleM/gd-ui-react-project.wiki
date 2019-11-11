@@ -12,10 +12,10 @@ Welcome to the gd-ui-react-project wiki!
 *  `padding: 0 30px;` for iPhone 5/SE
 *  `box-sizing: border-box;`
 
-**Backend paginaton**
+**Backend paginaton:**
 In such endpoints, which support pagination, you can add query field "size"(4 by default) and "page"(1 by default).
 
-**Backend filters**
+**Backend filters:**
 In such endpoints, which support filters, you can add query field "filter=true" and then add special filters with wanted values: 
 "brands=value1,value2...", "categories=value3,value4..", "brands=value5,value6..", "colors=value7,value8..", "sizes=value9,value10..", "minprice", "minprice"
 
