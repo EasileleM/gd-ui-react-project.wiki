@@ -2,14 +2,15 @@ Welcome to the gd-ui-react-project wiki!
 
 **Adaptive layout**
 * Layout is created via graceful degradation strategy
-  Breakpoints: 
+* Breakpoints: 
+* 1024px for horizontal iPad
 * 768px for vertical iPad
 * 320px for vertical iPhone SE
 
 **Main layout style:**
 *  `max-width: 1270px;`
 *  `padding: 0 50px;`
-*  `padding: 0 30px;` for iPhone 5/SE
+*  `padding: 0 30px;` for iPhone 5/SE && iPad
 *  `box-sizing: border-box;`
 
 **Backend paginaton:**
